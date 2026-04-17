@@ -1,16 +1,44 @@
-## Hi there 👋
+<h1 align="center">Hey there! 👋 I'm Anjali Tiwari</h1>
 
-<!--
-**Miss-anjalitiwari/Miss-anjalitiwari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <em>A curious developer on a mission to build real-world things, one line of code at a time.</em>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me
+
+- 🌐 Currently learning **Web Development**
+- 🎯 Focusing on **HTML, CSS, JavaScript**
+- ⚛️ Exploring frameworks like **React**
+- 💡 Interested in building **real-world projects** and improving **problem-solving skills**
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Tools |
+|---|---|
+| **Languages** | HTML, CSS, JavaScript |
+| **Tools** | Git, GitHub, VS Code |
+| **Currently Exploring** | Responsive Design, APIs, Backend Basics |
+
+---
+
+## 🎯 Current Goals
+
+- 🚀 Build and deploy my first **full-stack project**
+- 🤝 Contribute to **open source**
+- 💪 Strengthen **JavaScript fundamentals**
+
+---
+
+## ⚡ Fun Fact
+
+> I started my coding journey with curiosity and now I can't stop building things 😄
+
+---
+
+<p align="center">
+  ⭐ <em>Thanks for visiting my profile!</em>
+</p>
